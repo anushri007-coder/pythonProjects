@@ -14,6 +14,6 @@ A classic Rock Paper Scissors game implemented in Python, allowing users to play
 4. To-Do List App
 A simple To-Do List application built using Python to help users manage and keep track of their tasks.
 
-Technologies Used
-Python-
+Technologies Used-
+Python
 VS Code
